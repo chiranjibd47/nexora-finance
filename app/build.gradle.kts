@@ -25,7 +25,7 @@ android {
         buildConfigField("String", "DEFAULT_CURRENCY", "\"INR\"")
         buildConfigField("String", "SUPABASE_URL", "\"https://nikqantbhmiejvogabzc.supabase.co\"")
         buildConfigField("String", "SUPABASE_ANON_KEY", "\"sb_publishable_KYhPktwJnnHI1demEBSjwg_GobqiQfR\"")
-        buildConfigField("Boolean", "FEATURE_AI_ASSISTANT_ENABLED", "true")
+        buildConfigField("Boolean", "FEATURE_AI_ASSISTANT_ENABLED", "false")
     }
 
     buildTypes {
