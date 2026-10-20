@@ -1,0 +1,10 @@
+<resources>
+    <color name="primary">#0F172A</color>
+    <color name="primary_variant">#1E293B</color>
+    <color name="accent">#0EA5E9</color>
+    <color name="income">#10B981</color>
+    <color name="expense">#EF4444</color>
+    <color name="surface_light">#F8FAFC</color>
+    <color name="surface_dark">#0B0F17</color>
+</resources>
+

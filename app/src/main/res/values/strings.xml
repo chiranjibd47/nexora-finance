@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Nexora Finance</string>
+    <string name="notification_listener_service_label">Nexora Transaction Detector</string>
+    <string name="notification_listener_service_description">Monitors notifications from authorized financial apps to detect and suggest transactions for user confirmation.</string>
+</resources>
+
